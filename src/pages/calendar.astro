@@ -2,12 +2,17 @@
 import Base from '../layouts/Base.astro';
 import data from '../data/events.json';
 
-// Group events under a heading for each year, in the order they appear in events.json.
+// Upcoming events come first and past ones (when the site was built) follow, each grouped under a
+// heading for each year, in the order they appear in events.json.
+const today = new Date();
+today.setHours(0, 0, 0, 0);
+const isPast = (event) => new Date(`${event.end}T23:59:59`) < today;
 const years = [];
-for (const event of data.events) {
+for (const event of [...data.events.filter((e) => !isPast(e)), ...data.events.filter(isPast)]) {
   const year = event.end.slice(0, 4);
-  let group = years.find((g) => g.year === year);
-  if (!group) years.push((group = { year, events: [] }));
+  const past = isPast(event);
+  let group = years.find((g) => g.year === year && g.past === past);
+  if (!group) years.push((group = { year, past, events: [] }));
   group.events.push(event);
 }
 
