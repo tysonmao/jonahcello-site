@@ -32,7 +32,7 @@ const statusLabel = { 'out-of-stock': 'Out of stock', 'coming-soon': 'Coming soo
 
   <div class="store-grid">
     {products.map((product) => (
-      <div class={`product${product.status === 'available' ? '' : ' product-unavailable'}`}>
+      <div id={product.id} class={`product${product.status === 'available' ? '' : ' product-unavailable'}`}>
         <div class="product-media">
           {product.image
             ? <img src={product.image} alt={`${product.title} cover`} loading="lazy" width="1000" height="1000">
@@ -241,6 +241,12 @@ const statusLabel = { 'out-of-stock': 'Out of stock', 'coming-soon': 'Coming soo
       });
 
       render();
+
+      // Links such as /store.html#trinity-cd jump straight to the item; smooth scrolling can stall during page load.
+      window.addEventListener('load', function () {
+        var linked = location.hash && document.getElementById(location.hash.slice(1));
+        if (linked) linked.scrollIntoView({ behavior: 'instant', block: 'start' });
+      });
     })();
   </script>
 </Base>
