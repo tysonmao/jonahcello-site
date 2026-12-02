@@ -77,14 +77,6 @@ const statusLabel = { 'out-of-stock': 'Out of stock', 'coming-soon': 'Coming soo
     </div>
   </section>
 
-  <div class="notice store-note">
-    <p><strong>Still to do</strong></p>
-    <ul>
-      <li>Cover art for Trinity, the sheet music, and Bach IV&ndash;VI.</li>
-      <li>Apparel once it is restocked; individual song PDFs once the titles are known.</li>
-    </ul>
-  </div>
-
   <script slot="end" is:inline define:vars={{ catalogue, personalization, intlPrice: Number(shipping.international.price) }}>
     // Basket lives in this browser only; the server re-prices everything from the catalogue at checkout.
     (function () {
