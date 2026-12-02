@@ -17,7 +17,7 @@ const featured = data.featured.map((id) => {
 const more = data.performances.flatMap((p) => {
   const videos = (p.videos ?? []).filter((v) => !data.featured.includes(v.id));
   const split = (p.videos?.length ?? 0) > 1;
-  const cards = videos.map((v) => ({ title: split ? v.title : p.title, meta: p.meta, video: v, audio: undefined }));
+  const cards = videos.map((v) => ({ title: split ? v.title : p.title, meta: v.meta ?? p.meta, video: v, audio: undefined }));
   if (p.audio) cards.push({ title: p.title, meta: p.meta, video: undefined, audio: p.audio });
   if (!p.videos?.length && !p.audio) cards.push({ title: p.title, meta: p.meta, video: undefined, audio: undefined });
   return cards;
@@ -49,7 +49,11 @@ const more = data.performances.flatMap((p) => {
           </div>
         )}
         <h3>{c.title}</h3>
-        <p class="meta">{c.meta}</p>
+        {c.video?.album ? (
+          <p class="meta">From <a href={c.video.album.url} target="_blank" rel="noopener">{c.video.album.title}</a> — filmed by {c.video.filmedBy}</p>
+        ) : (
+          <p class="meta">{c.meta}</p>
+        )}
       </div>
     ))}
   </div>

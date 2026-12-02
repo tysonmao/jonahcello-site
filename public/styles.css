@@ -418,6 +418,7 @@ button.btn { cursor: pointer; border: none; font-family: inherit; }
   margin: 0 0 6px;
 }
 .video-item .meta { color: var(--muted); font-size: 0.85rem; white-space: pre-line; }
+.video-item .meta a { color: var(--accent); text-decoration: underline; }
 .video-item .audio-frame {
   aspect-ratio: 16 / 9;
   display: flex;
