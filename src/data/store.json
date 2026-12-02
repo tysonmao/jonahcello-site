@@ -113,7 +113,8 @@
       "shipped": true,
       "personalizable": true,
       "description": "Trio Barclay.",
-      "stripeProductId": "prod_VZ51eMjooIOff9"
+      "stripeProductId": "prod_VZ51eMjooIOff9",
+      "image": "images/trinity-cover.jpg"
     },
     {
       "id": "bach-i-adoration-cd",
@@ -193,7 +194,8 @@
       "shipped": true,
       "personalizable": true,
       "description": "The Chaconne from Bach’s Partita for Violin No. 2, transcribed for cello by Jonah Kim with notes by Edward Aldwell.",
-      "stripeProductId": "prod_VZ51fxhEdetmmI"
+      "stripeProductId": "prod_VZ51fxhEdetmmI",
+      "image": "images/bach-chaconne-manuscript.jpg"
     },
     {
       "id": "bach-chaconne-pdf",
@@ -204,7 +206,8 @@
       "shipped": false,
       "personalizable": false,
       "description": "The same transcription as a PDF, emailed after your order.",
-      "stripeProductId": "prod_VZ51sMxtWGDmCX"
+      "stripeProductId": "prod_VZ51sMxtWGDmCX",
+      "image": "images/bach-chaconne-manuscript.jpg"
     },
     {
       "id": "trinity-hymns-print",
@@ -232,23 +235,25 @@
       "id": "popular-songs-print",
       "title": "Popular Songs for Two Cellos",
       "format": "Printed score",
-      "price": "65.00",
+      "price": "30.00",
       "status": "coming-soon",
       "shipped": true,
       "personalizable": true,
       "description": "Arrangements for two cellos, including Pompeii, Dynamite and Africa.",
-      "stripeProductId": ""
+      "stripeProductId": "",
+      "image": "images/popular-songs-two-cellos.svg"
     },
     {
       "id": "popular-songs-pdf",
       "title": "Popular Songs for Two Cellos",
       "format": "PDF download",
-      "price": "55.00",
-      "status": "coming-soon",
+      "price": "20.00",
+      "status": "available",
       "shipped": false,
       "personalizable": false,
       "description": "Arrangements for two cellos, including Pompeii, Dynamite and Africa.",
-      "stripeProductId": ""
+      "stripeProductId": "prod_VjolsVaEQ4AX3y",
+      "image": "images/popular-songs-two-cellos.svg"
     },
     {
       "id": "american-songbook-print",

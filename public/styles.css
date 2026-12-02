@@ -678,9 +678,6 @@ button.btn { cursor: pointer; border: none; font-family: inherit; }
 .product-actions .btn { margin: 0; }
 .product-actions .btn[disabled] { opacity: 0.45; cursor: not-allowed; }
 .product-actions .btn[disabled]:hover { background: var(--accent); border-color: var(--accent); }
-.store-note { margin-top: 56px; }
-.store-note p { margin: 0 0 8px; font-size: 0.9rem; }
-.store-note ul { margin: 0; padding-left: 20px; font-size: 0.9rem; }
 @media (max-width: 860px) {
   .store-grid { grid-template-columns: repeat(2, 1fr); gap: 36px 24px; }
 }
