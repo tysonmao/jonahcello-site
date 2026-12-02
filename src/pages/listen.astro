@@ -12,11 +12,16 @@ const featured = data.featured.map((id) => {
   return { id, title: video.featuredTitle ?? performance.title, meta: video.featuredMeta ?? performance.meta, videoTitle: video.title };
 });
 
-// Everything else, skipping videos already featured above.
-// A performance drops out only if all of its videos are featured and it has no audio.
-const more = data.performances
-  .map((p) => ({ ...p, allFeatured: !!p.videos?.length, videos: (p.videos ?? []).filter((v) => !data.featured.includes(v.id)) }))
-  .filter((p) => p.videos.length > 0 || p.audio || !p.allFeatured);
+// Everything else, skipping videos already featured above. Each video or audio recording gets its
+// own card. A performance with neither still gets a text card, unless all its videos are featured.
+const more = data.performances.flatMap((p) => {
+  const videos = (p.videos ?? []).filter((v) => !data.featured.includes(v.id));
+  const split = (p.videos?.length ?? 0) > 1;
+  const cards = videos.map((v) => ({ title: split ? v.title : p.title, meta: p.meta, video: v, audio: undefined }));
+  if (p.audio) cards.push({ title: p.title, meta: p.meta, video: undefined, audio: p.audio });
+  if (!p.videos?.length && !p.audio) cards.push({ title: p.title, meta: p.meta, video: undefined, audio: undefined });
+  return cards;
+});
 ---
 <Base title="Stream — Jonah Kim" description="Watch and listen to cellist Jonah Kim in live performances of Bach, Brahms, Beethoven, Tchaikovsky, and more." path="/listen.html" active="stream">
   <h1 class="page-title">Stream</h1>
@@ -34,23 +39,17 @@ const more = data.performances
 
   <h2 class="section-title spaced">More Performances</h2>
   <div class="video-grid">
-    {more.map((p) => (
+    {more.map((c) => (
       <div class="video-item">
-        <h3>{p.title}</h3>
-        <p class="meta">{p.meta}</p>
-        {p.videos.length > 1 ? (
-          <div class="stack">
-            {p.videos.map((v) => (
-              <div>
-                <YouTube id={v.id} title={v.title} />
-                <p class="video-caption">{v.title}</p>
-              </div>
-            ))}
+        {c.video && <YouTube id={c.video.id} title={c.video.title} />}
+        {c.audio && (
+          <div class="audio-frame">
+            <span>Audio recording</span>
+            <audio controls preload="metadata" src={c.audio} aria-label={c.title}></audio>
           </div>
-        ) : (
-          p.videos.map((v) => <YouTube id={v.id} title={v.title} />)
         )}
-        {p.audio && <audio controls src={p.audio}></audio>}
+        <h3>{c.title}</h3>
+        <p class="meta">{c.meta}</p>
       </div>
     ))}
   </div>
