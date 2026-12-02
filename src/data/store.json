@@ -75,8 +75,7 @@
       "personalizable": true,
       "description": "With pianist Robert Koenig, on Delos. The Kodály Solo Sonata, Mark Abel’s Approaching Autumn, and the Grieg sonata.",
       "stripeProductId": "prod_VZ51FqSmbGQjyr",
-      "image": "images/1632933394668-GY0ZGKMGR0DQPVJF7Q0S__Album-Cover.jpg",
-      "listen": "https://newalbm.link/approachingautumn"
+      "image": "images/1632933394668-GY0ZGKMGR0DQPVJF7Q0S__Album-Cover.jpg"
     },
     {
       "id": "rachmaninoff-barber-cd",
@@ -88,8 +87,7 @@
       "personalizable": true,
       "description": "With pianist Sean Kennard, on Delos. The Rachmaninoff Sonata, Op. 19, and the Barber Sonata, Op. 6.",
       "stripeProductId": "prod_VZ51UGEKpCt8Q8",
-      "image": "images/1628813632426-CK1TW1MXC10KPJA1LTR4__image-asset.png",
-      "listen": "https://smarturl.it/kimkennardrachbarber"
+      "image": "images/1628813632426-CK1TW1MXC10KPJA1LTR4__image-asset.png"
     },
     {
       "id": "beyond-the-pacific-cd",
@@ -101,8 +99,7 @@
       "personalizable": true,
       "description": "Trio Barclay’s debut album on Orchid Classics: new piano trios by Sheridan Seyfried, John Wineglass and Michael Fine.",
       "stripeProductId": "prod_VZ51brZABKm1vb",
-      "image": "images/beyond-the-pacific-cover.jpg",
-      "listen": "https://orchid-music.lnk.to/BeyondThePacificWE"
+      "image": "images/beyond-the-pacific-cover.jpg"
     },
     {
       "id": "trinity-cd",
