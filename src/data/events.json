@@ -93,19 +93,24 @@
       "venue": ["Samper Hall, Cabrillo College, Aptos"]
     },
     {
-      "month": "Apr", "day": "TBA", "end": "2027-04-30",
-      "title": "Dvorak Concerto",
-      "venue": ["San Miguel de Allende"]
-    },
-    {
       "month": "May", "day": "16", "end": "2027-05-16",
       "title": "Tchaikovsky <em>Souvenir de Florence</em> & more",
       "venue": ["Samper Hall, Cabrillo College, Aptos"]
     },
     {
+      "month": "May", "day": "TBA", "end": "2027-05-31",
+      "title": "Haydn Concertos",
+      "venue": ["San Miguel de Allende"]
+    },
+    {
       "month": "Jun", "day": "10", "end": "2027-06-10",
       "title": "Jonah Kim & Jaron Lanier",
       "venue": ["Kuumbwa Jazz Center, Santa Cruz"]
+    },
+    {
+      "month": "Jul", "day": "TBA", "end": "2027-07-31",
+      "title": "Dvorak Concerto",
+      "venue": ["San Miguel de Allende"]
     },
     {
       "month": "Aug", "day": "TBA", "end": "2027-08-31",
