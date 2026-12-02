@@ -1,13 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import SocialIcons from '../components/SocialIcons.astro';
 
 // Messages are delivered by Formspree (formspree.io) to the inbox set on the form in Tyson's Formspree account.
 const formEndpoint = 'https://formspree.io/f/xgaejrra';
 ---
 <Base title="Contact — Jonah Kim" description="Contact cellist Jonah Kim for booking and inquiries." path="/contact.html" active="contact">
   <h1 class="page-title">Contact</h1>
-  <p class="contact-intro">For booking and all other inquiries, send a message below. It goes directly to Jonah.</p>
+  <p class="contact-intro">Thank you for visiting. For booking and all other inquiries, please send a message below.</p>
 
   <form class="form-grid" id="contact-form" action={formEndpoint} method="POST">
     <input type="hidden" name="_subject" value="New message from jonahcello.com">
@@ -48,9 +47,6 @@ const formEndpoint = 'https://formspree.io/f/xgaejrra';
     <h2 class="section-title">Thanks, your message was sent.</h2>
     <p>Jonah will reply to the email address you entered.</p>
   </div>
-
-  <h2 class="section-title spaced">Social Media</h2>
-  <SocialIcons />
 
   <script slot="end" is:inline>
     // Send the form in the background so visitors stay on the page. Without JavaScript,
