@@ -18,11 +18,11 @@
       "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano, featuring Julia Rowe & Wei Wang, ballet. Kodály from Approaching Autumn — filmed by Kim Huynh.",
       "videos": [
         { "id": "XEVIkHJW6lE", "title": "Dvořák: Silent Woods", "featuredTitle": "Dvořák Silent Woods", "featuredMeta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022." },
-        { "id": "gxapciDizs8", "title": "Barber: Cello Sonata", "featuredTitle": "Barber Cello Sonata", "featuredMeta": "Complete live performance with Dominic Cheli, piano. Festival Mozaic, October 2, 2022." },
-        { "id": "Te85lVxlhGg", "title": "Seyfried: Dancing in the Eye of the Storm (premiere)" },
-        { "id": "sng9QL6c_t0", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 1)" },
-        { "id": "RGQM0Qrgv7Q", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 2)" },
-        { "id": "1g1uUAHb03M", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 3)" }
+        { "id": "gxapciDizs8", "title": "Barber: Cello Sonata", "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.", "featuredTitle": "Barber Cello Sonata", "featuredMeta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
+        { "id": "Te85lVxlhGg", "title": "Seyfried: Dancing in the Eye of the Storm (premiere)", "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
+        { "id": "sng9QL6c_t0", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 1)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" },
+        { "id": "RGQM0Qrgv7Q", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 2)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" },
+        { "id": "1g1uUAHb03M", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 3)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" }
       ]
     },
     {
@@ -41,16 +41,6 @@
       "title": "Brahms Sonata No. 1 in E minor",
       "meta": "Op. 38: I. Allegro non troppo · II. Allegretto quasi Menuetto · III. Allegro. With pianist Miles Graber, October 2018 at St. Mary’s Cathedral, San Francisco, CA.",
       "videos": [{ "id": "ggvX4Kq1hy0", "title": "Brahms Sonata No. 1" }]
-    },
-    {
-      "title": "Fauré Élégie",
-      "meta": "Gabriel Fauré – Élegie, Op. 24. Featuring Julia Rowe, SF Ballet, for Music in May Festival 2020, Santa Cruz, CA.",
-      "videos": [{ "id": "iC65zCCsUNQ", "title": "Fauré Élégie" }]
-    },
-    {
-      "title": "Mascagni Intermezzo",
-      "meta": "Intermezzo from Cavalleria Rusticana. Featuring Julia Rowe, SF Ballet, April 2020, San Francisco, CA.",
-      "videos": [{ "id": "oPCcVBI3he4", "title": "Mascagni Intermezzo" }]
     },
     {
       "title": "Beethoven “Magic Flute” Variations",
@@ -121,6 +111,11 @@
       "title": "Bach Chaconne (2006)",
       "meta": "J.S. Bach – Chaconne from Partita for Violin No. 2. Presented by Borealis Music Society at Trinity Church, Philadelphia, PA, 2006. Transcribed for cello by Jonah Kim with notes by Edward Aldwell.",
       "videos": [{ "id": "kjrVXM2iChA", "title": "Bach Chaconne (2006), Part I" }]
+    },
+    {
+      "title": "Mascagni Intermezzo",
+      "meta": "Intermezzo from Cavalleria Rusticana. Featuring Julia Rowe, SF Ballet, April 2020, San Francisco, CA.",
+      "videos": [{ "id": "oPCcVBI3he4", "title": "Mascagni Intermezzo" }]
     }
   ]
 }
