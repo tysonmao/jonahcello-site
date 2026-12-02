@@ -632,7 +632,7 @@ button.btn { cursor: pointer; border: none; font-family: inherit; }
   color: #33303a;
 }
 .store-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 32px; }
-.product { display: flex; flex-direction: column; gap: 16px; }
+.product { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 24px; }
 .product-media img { border-radius: 3px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
 /* Covers Jonah hasn't supplied art for yet: a plain typographic sleeve, so the tile reads as
    a designed cover rather than a missing image. Delete nothing here when art arrives — a
