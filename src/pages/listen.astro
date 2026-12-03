@@ -50,7 +50,7 @@ const more = data.performances.flatMap((p) => {
         )}
         <h3>{c.title}</h3>
         {c.video?.album ? (
-          <p class="meta">From <a href={c.video.album.url} target="_blank" rel="noopener">{c.video.album.title}</a> — filmed by {c.video.filmedBy}</p>
+          <p class="meta">From <a href={c.video.album.url}>{c.video.album.title}</a> — filmed by {c.video.filmedBy}</p>
         ) : (
           <p class="meta">{c.meta}</p>
         )}

@@ -1,34 +1,53 @@
 {
-  "featured": ["SLEUMCG3bvU", "XEVIkHJW6lE", "ywSxUU7sf8g", "VuhUz6JgEak"],
+  "featured": ["VuhUz6JgEak", "XEVIkHJW6lE", "ywSxUU7sf8g", "XOuYFK4vJbc"],
   "performances": [
     {
-      "title": "Mark Abel: A Door Opens",
+      "title": "Seyfried Dancing in the Eye of the Storm (premiere)",
+      "meta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.",
+      "videos": [{ "id": "Te85lVxlhGg", "title": "Seyfried Dancing in the Eye of the Storm (premiere)" }]
+    },
+    {
+      "title": "Beethoven Sonata in A Major",
+      "meta": "Artist in residence Jonah Kim live from Festival Mozaic, March 26, 2023. With Sean Kennard, piano. Audio by Tyson Leonard, video by Heraldo Creative Studio.",
+      "videos": [{ "id": "7p45EyD0ba8", "title": "Beethoven Sonata in A Major" }]
+    },
+    {
+      "title": "Schubert Arpeggione Sonata",
+      "meta": "A feature for tonebase Cello on Franz Schubert’s Arpeggione Sonata. With Dominic Cheli, pianist.",
+      "videos": [{ "id": "XOuYFK4vJbc", "title": "Schubert Arpeggione Sonata" }]
+    },
+    {
+      "title": "Mark Abel A Door Opens (Part 1)",
       "meta": "With Keisuke Nakagoshi, piano. Kanbar Performing Arts Center, San Francisco, February 9, 2026. Audio and video by Matt Carr. From Mark Abel’s Delos album 4.4.2.",
       "videos": [
-        { "id": "SLEUMCG3bvU", "title": "Mark Abel: A Door Opens (Part 1)", "featuredTitle": "Mark Abel: A Door Opens (Part 1)" }
+        { "id": "SLEUMCG3bvU", "title": "Mark Abel A Door Opens (Part 1)", "featuredTitle": "Mark Abel A Door Opens (Part 1)" }
       ]
     },
     {
-      "title": "Mark Abel: Approaching Autumn",
+      "title": "Mark Abel Approaching Autumn",
       "meta": "Live complete performance with Dominic Cheli, piano, 2023. The title work of Jonah’s Delos album Approaching Autumn.",
-      "videos": [{ "id": "XQPgAnAn1kE", "title": "Mark Abel: Approaching Autumn (live, 2023)" }]
+      "videos": [{ "id": "XQPgAnAn1kE", "title": "Mark Abel Approaching Autumn (live, 2023)" }]
     },
     {
       "title": "Songs That Make Us Dance",
       "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano, featuring Julia Rowe & Wei Wang, ballet. Kodály from Approaching Autumn — filmed by Kim Huynh.",
       "videos": [
-        { "id": "XEVIkHJW6lE", "title": "Dvořák: Silent Woods", "featuredTitle": "Dvořák Silent Woods", "featuredMeta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022." },
-        { "id": "gxapciDizs8", "title": "Barber: Cello Sonata", "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.", "featuredTitle": "Barber Cello Sonata", "featuredMeta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
-        { "id": "Te85lVxlhGg", "title": "Seyfried: Dancing in the Eye of the Storm (premiere)", "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
-        { "id": "sng9QL6c_t0", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 1)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" },
-        { "id": "RGQM0Qrgv7Q", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 2)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" },
-        { "id": "1g1uUAHb03M", "title": "Kodály: Sonata for Solo Cello, Op. 8 (Promo 3)", "album": { "title": "Approaching Autumn", "url": "https://newalbm.link/approachingautumn" }, "filmedBy": "Kim Huynh" }
+        { "id": "XEVIkHJW6lE", "title": "Dvořák Silent Woods", "featuredTitle": "Dvořák Silent Woods", "featuredMeta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022." },
+        { "id": "gxapciDizs8", "title": "Barber Cello Sonata", "meta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.", "featuredTitle": "Barber Cello Sonata", "featuredMeta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
+        { "id": "sng9QL6c_t0", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 1)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
+        { "id": "RGQM0Qrgv7Q", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 2)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
+        { "id": "1g1uUAHb03M", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 3)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" }
       ]
     },
     {
       "title": "Chopin Sonata Live in Concert",
       "meta": "Jonah Kim, cello; Scott Cuellar, piano. Chopin Sonata for Cello & Piano in G minor, Op. 65. Performed live July 2020 at CPMF, San Antonio, TX.",
       "audio": "/audio/chopin-sonata-op65-i-allegro-moderato.mp3"
+    },
+    {
+      "title": "Ken Ueno Uri (world premiere)",
+      "meta": "Uri (우리 · 私たち) for cello and piano (2020) dedicated to Cellist Jonah Kim. Live premiere with Dominic Cheli, piano. Samper Recital Hall, Cabrillo College, May 14, 2023, presented by the Santa Cruz Symphony. Audio and video by Matt Carr.",
+      "videos": [{ "id": "55qgJb3IUHY", "title": "Ken Ueno Uri (world premiere)" }]
     },
     {
       "title": "Bach Chaconne",
@@ -39,7 +58,7 @@
     },
     {
       "title": "Brahms Sonata No. 1 in E minor",
-      "meta": "Op. 38: I. Allegro non troppo · II. Allegretto quasi Menuetto · III. Allegro. With pianist Miles Graber, October 2018 at St. Mary’s Cathedral, San Francisco, CA.",
+      "meta": "Op. 38 · I. Allegro non troppo · II. Allegretto quasi Menuetto · III. Allegro. With pianist Miles Graber, October 2018 at St. Mary’s Cathedral, San Francisco, CA.",
       "videos": [{ "id": "ggvX4Kq1hy0", "title": "Brahms Sonata No. 1" }]
     },
     {
@@ -49,7 +68,7 @@
     },
     {
       "title": "Beethoven Sonata in F Major",
-      "meta": "Op. 5 No. 1: I. Adagio sostenuto – Allegro · II. Rondo. Allegro vivace. With pianist Jeffrey Sykes, December 2019 at St. Mary’s Cathedral, San Francisco, CA.",
+      "meta": "Op. 5 No. 1 · I. Adagio sostenuto – Allegro · II. Rondo. Allegro vivace. With pianist Jeffrey Sykes, December 2019 at St. Mary’s Cathedral, San Francisco, CA.",
       "videos": [{ "id": "e2CCibudZNY", "title": "Beethoven Sonata in F Major" }]
     },
     {
