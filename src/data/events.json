@@ -21,6 +21,12 @@
       "venue": ["Music Society of San Miguel de Allende · 2026 Chamber Music Festival"]
     },
     {
+      "month": "Sep", "day": "6", "end": "2026-09-06",
+      "title": "Beethoven Triple Concerto",
+      "details": ["SF Camerata, conducted by Yuxin Dai", "With Eric Silberger, violin, and David Kaplan, piano"],
+      "venue": ["Herbst Theatre, San Francisco"]
+    },
+    {
       "month": "Sep", "day": "20", "end": "2026-09-20",
       "title": "Kol Nidrei",
       "venue": [{ "text": "7:30 PM, Peninsula Temple Sholom, Burlingame", "link": { "label": "Peninsula Temple Sholom", "url": "https://www.sholom.org/" } }]
@@ -44,6 +50,11 @@
           { "start": "2026-10-04T14:00:00-07:00", "venue": "mello" }
         ]
       }
+    },
+    {
+      "month": "Oct", "day": "7", "end": "2026-10-07",
+      "title": "Jonah Kim & Jaron Lanier",
+      "venue": ["Kuumbwa Jazz Center, Santa Cruz"]
     },
     {
       "month": "Oct", "day": "9", "end": "2026-10-09",
