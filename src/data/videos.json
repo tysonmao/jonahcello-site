@@ -82,11 +82,6 @@
       "videos": [{ "id": "IPCamhMi4z4", "title": "Kreisler Tambourin Chinois" }]
     },
     {
-      "title": "Vaughan Williams Piano Quintet",
-      "meta": "Piano Quintet in C minor. With John Novacek, piano; Scott Yoo, violin; Jessica Oudin, viola; Jonah Kim, cello; Susan Cahill, bass. Festival Mozaic, July 2017.",
-      "videos": [{ "id": "3na3sPQXmHA", "title": "Vaughan Williams Piano Quintet" }]
-    },
-    {
       "title": "Debussy Sonata",
       "meta": "Sonata for Cello and Piano. Alliance Française’s French Classical Music Festival, Tateuchi Hall, Mountain View, CA, June 19, 2015.",
       "videos": [{ "id": "jcN_iu4hJ94", "title": "Debussy Sonata" }]
@@ -97,9 +92,19 @@
       "videos": [{ "id": "WggFLadMXyw", "title": "Granero Concerto da Camera, cello cadenza" }]
     },
     {
-      "title": "Dvorak Songs My Mother Taught Me",
-      "meta": "With Sheridan Seyfried, piano. Rehoboth Beach, DE, 2018.",
-      "videos": [{ "id": "z2iICOltbGc", "title": "Dvorak Songs My Mother Taught Me" }]
+      "title": "Vaughan Williams Piano Quintet",
+      "meta": "Piano Quintet in C minor. With John Novacek, piano; Scott Yoo, violin; Jessica Oudin, viola; Jonah Kim, cello; Susan Cahill, bass. Festival Mozaic, July 2017.",
+      "videos": [{ "id": "3na3sPQXmHA", "title": "Vaughan Williams Piano Quintet" }]
+    },
+    {
+      "title": "Fauré Piano Quartet No. 1 in C minor",
+      "meta": "With Stewart Goodyear, piano; Scott Yoo, violin; Caitlin Lynch, viola; Jonah Kim, cello. Festival Mozaic, Mission San Miguel Arcángel, July 26, 2023.",
+      "videos": [{ "id": "mRZAy6a6_Cc", "title": "Fauré Piano Quartet No. 1 in C minor" }]
+    },
+    {
+      "title": "Schubert Cello Quintet",
+      "meta": "D.956. With Scott Yoo & Aurelia Duca, violin; Maurycy Banaszek, viola; Jonah Kim & Michael Katz, cello. Recorded live July 29, 2018.",
+      "videos": [{ "id": "kwB8ozuj3sI", "title": "Schubert Cello Quintet" }]
     },
     {
       "title": "Roussel Serenade",
@@ -112,9 +117,9 @@
       "videos": [{ "id": "IDtTlpvh3w4", "title": "Offenbach Les Larmes de Jacqueline" }]
     },
     {
-      "title": "Schubert Cello Quintet",
-      "meta": "D.956. With Scott Yoo & Aurelia Duca, violin; Maurycy Banaszek, viola; Jonah Kim & Michael Katz, cello. Recorded live July 29, 2018.",
-      "videos": [{ "id": "kwB8ozuj3sI", "title": "Schubert Cello Quintet" }]
+      "title": "Dvorak Songs My Mother Taught Me",
+      "meta": "With Sheridan Seyfried, piano. Rehoboth Beach, DE, 2018.",
+      "videos": [{ "id": "z2iICOltbGc", "title": "Dvorak Songs My Mother Taught Me" }]
     },
     {
       "title": "Tower – Rising",
