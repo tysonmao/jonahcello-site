@@ -9,6 +9,18 @@
   },
   "events": [
     {
+      "month": "Jul", "day": "25", "end": "2026-07-25",
+      "title": "SONETTO",
+      "details": ["A cabaret with Lady Zen, mezzo-soprano and poet"],
+      "venue": [{ "text": "1:00 PM, Marin Shakespeare Company, San Rafael", "link": { "label": "Marin Shakespeare Company", "url": "https://www.purplepass.com/events/379560-sonetto-a-cabaret-with-lady-zen-and-jonah-kim-jul-25th-2026" } }]
+    },
+    {
+      "month": "Aug", "day": "2–10", "end": "2026-08-10",
+      "title": "Summer Festival (FASMA)",
+      "details": ["Highlights", "Trio Barclay Recital · Thu 7:00 PM, Teatro Ángela Peralta", "“The Baroque Experience” with Camerata Allende Orchestra · Sat 6:00 PM, Foro Cultural El Obraje", "Jonah Kim, conductor; Sean Kennard, piano soloist; Dennis Kim & Adrian Barrera, violin soloists"],
+      "venue": ["Music Society of San Miguel de Allende · 2026 Chamber Music Festival"]
+    },
+    {
       "month": "Sep", "day": "20", "end": "2026-09-20",
       "title": "Kol Nidrei",
       "venue": [{ "text": "7:30 PM, Peninsula Temple Sholom, Burlingame", "link": { "label": "Peninsula Temple Sholom", "url": "https://www.sholom.org/" } }]
