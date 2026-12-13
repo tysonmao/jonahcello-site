@@ -261,7 +261,7 @@ h2.section-title {
 .releases { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .release { display: grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: start; }
 .release img { border-radius: 3px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); }
-.release h3, .home-video h3 {
+.release h3 {
   margin: 0 0 4px;
   font-family: "Playfair Display", Georgia, serif;
   font-size: 1.3rem;
@@ -271,9 +271,6 @@ h2.section-title {
 .release-sub { font-size: 0.85rem; color: var(--muted); }
 .release p.release-sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
 
-.home-video { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
-.home-video .hero-video { margin: 0; }
-.home-video .release-sub { margin: 0 0 20px; }
 
 .press {
   display: grid;
@@ -309,7 +306,6 @@ h2.section-title {
   .home-hero-photo img { height: auto; aspect-ratio: 4 / 5; max-height: 560px; }
   .upcoming, .press { grid-template-columns: 1fr; gap: 28px; }
   .releases { grid-template-columns: 1fr; gap: 32px; }
-  .home-video { grid-template-columns: 1fr; gap: 24px; }
   .home-section { margin-bottom: 56px; }
 }
 @media (max-width: 420px) {
