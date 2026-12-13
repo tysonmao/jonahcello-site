@@ -1,6 +1,13 @@
 {
-  "featured": ["VuhUz6JgEak", "XEVIkHJW6lE", "ywSxUU7sf8g", "XOuYFK4vJbc"],
+  "featured": ["HROrjlfeDQI", "XEVIkHJW6lE", "VuhUz6JgEak", "XOuYFK4vJbc"],
   "performances": [
+    {
+      "title": "Mark Abel A Door Opens (Part 1)",
+      "meta": "With Keisuke Nakagoshi, piano. Kanbar Performing Arts Center, San Francisco, February 9, 2026. Audio and video by Matt Carr. From Mark Abel’s Delos album 4.4.2.",
+      "videos": [
+        { "id": "SLEUMCG3bvU", "title": "Mark Abel A Door Opens (Part 1)", "featuredTitle": "Mark Abel A Door Opens (Part 1)" }
+      ]
+    },
     {
       "title": "Seyfried Dancing in the Eye of the Storm (premiere)",
       "meta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.",
@@ -12,16 +19,19 @@
       "videos": [{ "id": "7p45EyD0ba8", "title": "Beethoven Sonata in A Major" }]
     },
     {
+      "title": "Barber Cello Sonata",
+      "meta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.",
+      "videos": [{ "id": "gxapciDizs8", "title": "Barber Cello Sonata" }]
+    },
+    {
+      "title": "Tchaikovsky Rococo Variations",
+      "meta": "Variations on a Rococo Theme, Op. 33. With Orquesta Sinfonica Nacional, conducted by Jose Antonio Molina.",
+      "videos": [{ "id": "ywSxUU7sf8g", "title": "Tchaikovsky Rococo Variations" }]
+    },
+    {
       "title": "Schubert Arpeggione Sonata",
       "meta": "A feature for tonebase Cello on Franz Schubert’s Arpeggione Sonata. With Dominic Cheli, pianist.",
       "videos": [{ "id": "XOuYFK4vJbc", "title": "Schubert Arpeggione Sonata" }]
-    },
-    {
-      "title": "Mark Abel A Door Opens (Part 1)",
-      "meta": "With Keisuke Nakagoshi, piano. Kanbar Performing Arts Center, San Francisco, February 9, 2026. Audio and video by Matt Carr. From Mark Abel’s Delos album 4.4.2.",
-      "videos": [
-        { "id": "SLEUMCG3bvU", "title": "Mark Abel A Door Opens (Part 1)", "featuredTitle": "Mark Abel A Door Opens (Part 1)" }
-      ]
     },
     {
       "title": "Mark Abel Approaching Autumn",
@@ -33,7 +43,6 @@
       "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano, featuring Julia Rowe & Wei Wang, ballet. Kodály from Approaching Autumn — filmed by Kim Huynh.",
       "videos": [
         { "id": "XEVIkHJW6lE", "title": "Dvořák Silent Woods", "featuredTitle": "Dvořák Silent Woods", "featuredMeta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022." },
-        { "id": "gxapciDizs8", "title": "Barber Cello Sonata", "meta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr.", "featuredTitle": "Barber Cello Sonata", "featuredMeta": "Artist in residence Jonah Kim live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano — filmed by Matt Carr." },
         { "id": "sng9QL6c_t0", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 1)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
         { "id": "RGQM0Qrgv7Q", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 2)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
         { "id": "1g1uUAHb03M", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 3)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" }
@@ -72,9 +81,9 @@
       "videos": [{ "id": "e2CCibudZNY", "title": "Beethoven Sonata in F Major" }]
     },
     {
-      "title": "Tchaikovsky Rococo Variations",
-      "meta": "Variations on a Rococo Theme, Op. 33. With Orquesta Sinfonica Nacional, conducted by Jose Antonio Molina.",
-      "videos": [{ "id": "ywSxUU7sf8g", "title": "Tchaikovsky Rococo Variations" }]
+      "title": "Seyfried Cello Sonata, I. “Jazzy”",
+      "meta": "With Sean Kennard, piano. St. Martha’s Episcopal Church, Bethany Beach, Delaware, August 2026. Audio and video by Eric Silberger.",
+      "videos": [{ "id": "HROrjlfeDQI", "title": "Seyfried Cello Sonata, I. “Jazzy”" }]
     },
     {
       "title": "Kreisler Tambourin Chinois",
