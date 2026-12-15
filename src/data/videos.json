@@ -1,6 +1,11 @@
 {
-  "featured": ["HROrjlfeDQI", "XEVIkHJW6lE", "VuhUz6JgEak", "XOuYFK4vJbc"],
+  "featured": ["HROrjlfeDQI", "kqCv05HrLrU", "VuhUz6JgEak", "XOuYFK4vJbc"],
   "performances": [
+    {
+      "title": "Rachmaninoff Cello Sonata, III. Andante",
+      "meta": "With Christine McLeavey, piano. OpenAI, San Francisco, California, December 2026.",
+      "videos": [{ "id": "kqCv05HrLrU", "title": "Rachmaninoff Cello Sonata, III. Andante" }]
+    },
     {
       "title": "Mark Abel A Door Opens (Part 1)",
       "meta": "With Keisuke Nakagoshi, piano. Kanbar Performing Arts Center, San Francisco, February 9, 2026. Audio and video by Matt Carr. From Mark Abel’s Delos album 4.4.2.",
@@ -29,6 +34,11 @@
       "videos": [{ "id": "ywSxUU7sf8g", "title": "Tchaikovsky Rococo Variations" }]
     },
     {
+      "title": "Dvořák Silent Woods",
+      "meta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022.",
+      "videos": [{ "id": "XEVIkHJW6lE", "title": "Dvořák Silent Woods" }]
+    },
+    {
       "title": "Schubert Arpeggione Sonata",
       "meta": "A feature for tonebase Cello on Franz Schubert’s Arpeggione Sonata. With Dominic Cheli, pianist.",
       "videos": [{ "id": "XOuYFK4vJbc", "title": "Schubert Arpeggione Sonata" }]
@@ -42,7 +52,6 @@
       "title": "Songs That Make Us Dance",
       "meta": "Live from Festival Mozaic, October 2, 2022, with Dominic Cheli, piano, featuring Julia Rowe & Wei Wang, ballet. Kodály from Approaching Autumn — filmed by Kim Huynh.",
       "videos": [
-        { "id": "XEVIkHJW6lE", "title": "Dvořák Silent Woods", "featuredTitle": "Dvořák Silent Woods", "featuredMeta": "With Dominic Cheli, piano, and Julia Rowe & Wei Wang, ballet. Live from Festival Mozaic, October 2, 2022." },
         { "id": "sng9QL6c_t0", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 1)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
         { "id": "RGQM0Qrgv7Q", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 2)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" },
         { "id": "1g1uUAHb03M", "title": "Kodály Sonata for Solo Cello, Op. 8 (Promo 3)", "album": { "title": "Approaching Autumn", "url": "/store.html#approaching-autumn-cd" }, "filmedBy": "Kim Huynh" }
